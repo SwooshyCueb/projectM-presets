@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="300"
+   height="134"
+   viewBox="0 0 300 134"
+   sodipodi:docname="swooshzone_symbol.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   inkscape:export-filename="swooshzone_symbol.png"
+   inkscape:export-xdpi="272"
+   inkscape:export-ydpi="272"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Feather"
+       id="filter64"
+       x="-0.0018407496"
+       y="-0.004716048"
+       width="1.0036815"
+       height="1.0095299">
+      <feGaussianBlur
+         stdDeviation="0.00028495583"
+         result="blur"
+         id="feGaussianBlur62" />
+      <feComposite
+         in="SourceGraphic"
+         in2="blur"
+         operator="atop"
+         result="composite1"
+         id="feComposite62" />
+      <feComposite
+         in2="composite1"
+         operator="in"
+         result="composite2"
+         id="feComposite63" />
+      <feComposite
+         in2="composite2"
+         operator="in"
+         result="composite3"
+         id="feComposite64" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter1"
+       x="-0.0031294897"
+       y="-0.0080178337"
+       width="1.006259"
+       height="1.0161041">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.20884215"
+         id="feGaussianBlur1" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#000000"
+     bordercolor="#666666"
+     borderopacity="0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="8"
+     inkscape:cx="165.25"
+     inkscape:cy="56.75"
+     inkscape:window-width="1920"
+     inkscape:window-height="1159"
+     inkscape:window-x="0"
+     inkscape:window-y="20"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1"
+     inkscape:export-bgcolor="#000000ff" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1">
+    <path
+       id="path1"
+       style="mix-blend-mode:lighten;fill:#605965;stroke:#ffffff;stroke-width:0.7;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.65625;paint-order:normal;filter:url(#filter1)"
+       d="m 149.99999,15.324217 c -5.7682,0 -11.53641,2.942729 -19.5,8.828124 -3.3,2.438823 -10.29944,7.620388 -15.55469,11.513671 -26.17707,19.392953 -34.76898,33.709525 -25.681635,42.79687 6.430672,6.430672 11.423105,4.935254 24.191405,-7.249999 5.02145,-4.792162 11.81115,-10.642438 15.08789,-13.001952 3.27675,-2.359514 9.05207,-6.522014 12.83594,-9.249999 4.23762,-3.055118 6.42979,-4.583984 8.62109,-4.583984 2.1913,0 4.38347,1.528866 8.62109,4.583984 3.78387,2.727985 9.55919,6.890485 12.83594,9.249999 3.27674,2.359514 10.06644,8.20979 15.08789,13.001952 12.76829,12.185253 17.76072,13.680671 24.1914,7.249999 9.08734,-9.087345 0.49543,-23.403917 -25.68163,-42.79687 -5.25525,-3.893283 -12.25469,-9.074848 -15.55469,-11.513671 -7.96359,-5.885395 -13.7318,-8.828124 -19.5,-8.828124 z M 23.685545,81.158193 c -5.886947,0.31306 -9.685546,2.591499 -9.685546,7.451171 0,12.061946 5.311201,15.603366 34.449216,22.970706 11.577544,2.9273 24.650779,6.44611 29.050779,7.81836 11.578597,3.61106 13.187195,2.82922 9.412108,-4.57227 C 77.806144,96.972905 41.346388,80.219012 23.685545,81.158193 Z m 252.628885,0 c -17.66084,-0.939181 -54.12061,15.814712 -63.22656,33.667967 -3.77509,7.40149 -2.16649,8.18333 9.41211,4.57227 4.4,-1.37225 17.47324,-4.89106 29.05078,-7.81836 29.13802,-7.36734 34.44922,-10.90876 34.44922,-22.970706 0,-4.859672 -3.7986,-7.138111 -9.68555,-7.451171 z M 120.1621,88.082021 c -4.47802,0.185542 -8.47837,2.903109 -10.27344,8.894529 -2.23845,7.47126 4.2772,14.88079 14.5918,16.59375 2.21064,0.36713 5.59453,1.49344 7.51953,2.50391 5.76288,3.02508 7,1.86526 7,-6.5625 0,-12.9139 -10.28895,-21.783906 -18.83789,-21.429689 z m 59.67578,0 c -8.54894,-0.354217 -18.83789,8.515789 -18.83789,21.429689 0,8.42776 1.23712,9.58758 7,6.5625 1.925,-1.01047 5.30889,-2.13678 7.51953,-2.50391 10.3146,-1.71296 16.83024,-9.12249 14.59179,-16.59375 -1.79507,-5.99142 -5.79541,-8.708987 -10.27343,-8.894529 z" />
+  </g>
+</svg>

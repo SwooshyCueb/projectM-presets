@@ -1,0 +1,19 @@
+//float3 spritebg = float3(0.376,0.349,0.396);
+//float2 dz = float2 (dx,dy);
+//float3 tint_color = float3(0.428,0.163,0.518);
+//ret1 = (ret1 * (1.0 - tint_amount)) + (tint_color * tint_amount);
+q1 = 0.428;
+q2 = 0.163;
+q3 = 0.518;
+q4 = 0.6;
+
+//q5 = 0.620;
+//q6 = 0.780;
+//q7 = 0.655;
+//q5 = 0.348;
+//q6 = 0.500;
+//q7 = 0.381;
+q5 = 0.302;
+q6 = 0.663;
+q7 = 0.400;
+q8 = 0.4;
