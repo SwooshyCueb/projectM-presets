@@ -1,5 +1,7 @@
 *.milk
 /dist
+/presets
+/textures
 
 *.dxvk-cache
 settings.ini

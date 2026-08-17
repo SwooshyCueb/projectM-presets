@@ -338,8 +338,22 @@ def write_sprite_section(section_dir, preset_out_f):
 		return True
 	return False
 
-def generate_preset(preset_src_dir, preset_out_path):
+def generate_preset(preset_src_dir, wd):
 	l = logging.getLogger(__name__)
+
+	preset_name = preset_src_dir.name
+	preset_fname = preset_name + '.milk'
+
+	status(l, 'Generating preset \'%s\'', preset_name)
+
+	preset_dist_dir = wd / 'dist' / preset_name
+	preset_out_dir = preset_dist_dir / 'presets'
+	texture_out_dir = preset_dist_dir / 'textures'
+
+	all_presets_out_dir = wd / 'presets'
+	all_textures_out_dir = wd / 'textures'
+
+	textures_src_dir = preset_src_dir / 'textures'
 
 	preset_empty = True
 	with NamedTemporaryFile(mode='w', encoding='utf-8', newline='\r\n', suffix='.milk', delete=False) as preset_out_f:
@@ -365,10 +379,24 @@ def generate_preset(preset_src_dir, preset_out_path):
 		os.unlink(preset_out_f.name)
 	else:
 		preset_out_ptmp = Path(preset_out_f.name)
+
+		preset_out_dir.mkdir(parents=True, exist_ok=True)
+		all_presets_out_dir.mkdir(parents=True, exist_ok=True)
+
+		preset_dist_out = preset_out_dir / preset_fname
 		try:
-			preset_out_ptmp.replace(preset_out_path)
+			preset_out_ptmp.replace(preset_dist_out)
 		except Exception:
-			shutil.move(preset_out_ptmp, preset_out_path)
+			shutil.move(preset_out_ptmp, preset_dist_out)
+		preset_dist_out.copy(all_presets_out_dir / preset_fname)
+
+		if textures_src_dir.is_dir():
+			texture_out_dir.mkdir(parents=True, exist_ok=True)
+			all_textures_out_dir.mkdir(parents=True, exist_ok=True)
+			for texture_src_path in textures_src_dir.iterdir():
+				if texture_src_path.is_file():
+					texture_src_path.copy(texture_out_dir / texture_src_path.name)
+					texture_src_path.copy(all_textures_out_dir / texture_src_path.name)
 
 	return not preset_empty
 
@@ -385,7 +413,6 @@ def main():
 
 	cwd = Path.cwd()
 	presets_src_dir = cwd / 'src'
-	presets_out_dir = cwd / 'presets'
 
 	preset_qty = 0
 	generated_qty = 0
@@ -394,10 +421,7 @@ def main():
 		if not preset_src_dir.is_dir():
 			continue
 		preset_name = preset_src_dir.name
-		preset_fname = preset_name + '.milk'
-		preset_out_path = presets_out_dir / preset_fname
-		status(l, 'Generating preset \'%s\'', preset_name)
-		generated = generate_preset(preset_src_dir, preset_out_path)
+		generated = generate_preset(preset_src_dir, cwd)
 		preset_qty += 1
 		if generated:
 			generated_qty += 1
