@@ -1,9 +1,9 @@
 shader_body
 {
     // sample previous frame
-    float2 muv;
-    muv.x = uv.x-((.01*cos(uv.x*(5+2*bass_att)+time))+(.01*cos(uv.y*(5+2*bass_att)+time)))*.5*treb_att; 
-    muv.y = uv.y+((.01*sin(uv.x*(5+2*mid_att)+time))-(.01*cos(uv.y*(5+2*mid_att)+time)))*.5*bass_att;
+    float2 muv = float2(bass_att, treb_att) + 2.0 + 5.0;
+    muv.x = uv.x - ((0.01 * cos(uv.x * muv.x + time)) + (0.01 * cos(uv.y * muv.x + time))) * 0.5 * treb_att;
+    muv.y = uv.y + ((0.01 * sin(uv.x * muv.y + time)) - (0.01 * cos(uv.y * muv.y + time))) * 0.5 * bass_att;
     float3 blur1 = GetBlur2(muv);
     ret = tex2D( sampler_pw_main, muv ).xyz;
     ret.x = ret.x+(blur1.x)*(bass_att*.05);

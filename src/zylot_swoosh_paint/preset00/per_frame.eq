@@ -32,11 +32,21 @@ q13 = pow(q13, 2) * (3.0 - 2.0 * q13); // smoothstep
 //q13 = pow(q13, 3) * (q13 * (6.0 * q13 - 15.0) + 10.0); // smootherstep
 q13 = (0.8 * (1.0 - q13)) + (1.0 * q13);
 
-q14 = 12.0;
+q14 = 16.0;
 q14 = pow(min(treb, bass), q14) / pow(2, q14);
 q14 = min(q14, 1.0);
 q14 = pow(q14, 2) * (3.0 - 2.0 * q14); // smoothstep
 //q14 = pow(q14, 3) * (q14 * (6.0 * q14 - 15.0) + 10.0); // smootherstep
 
-q20 = 0.375 + 0.025 * bass_att;
-q21 = 0.050 + 0.005 * bass_att;
+q15 = 2.25;
+q15 = pow(min(bass, 1.0), q15) / pow(2, q15);
+
+q16 = 3.75;
+q16 = pow(min(treb, 1.0), q16) / pow(2, q16);
+
+q17 = max(q16, q15);
+
+q22 = 0.025 * bass_att;
+q20 = 0.375 + q22;
+q23 = 0.005 * bass_att;
+q21 = 0.050 + q23;
