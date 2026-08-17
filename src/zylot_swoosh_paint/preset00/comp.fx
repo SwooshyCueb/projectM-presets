@@ -29,9 +29,13 @@ shader_body
   symb_uv.y = symb_uv.y + q21;
   symb_uv = ((symb_uv - 0.5) / q20) + 0.5;
   float3 symb = tex2D(sampler_fc_swooshzone_symbol, symb_uv).xyz;
-  float3 ret2 = lerp(ret1, symb, min(-q17, 0.0) * 2.0);
+  float symb_bias = 3.0;
+  symb_bias = pow(mid_att, symb_bias) / pow(2, symb_bias);
+  symb_bias = min(-q15, 0.0) * 1.5 * (abs(q12) + abs(tint_color.w)) * abs(symb_bias);
+  float3 ret2 = lerp(ret1, symb, symb_bias);
+  symb_bias = min(symb_bias + 1.0, 0.0);
   ret1 = lerp(ret1, ret2, saturate(symb * 10000000));
-  ret1 = lerp(ret1, symb, saturate(symb * min((max(1.0, q13) * bass) * 1.15, 0.0)));
+  ret1 = lerp(ret1, symb, saturate(saturate(symb * max((max(1.0, q13) * bass), 0.0))) + symb_bias);
 
   ret = ret1;
 }

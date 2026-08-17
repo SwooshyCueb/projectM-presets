@@ -46,6 +46,9 @@ q16 = pow(min(treb, 1.0), q16) / pow(2, q16);
 
 q17 = max(q16, q15);
 
+//q18 = 1.00;
+//q18 = pow(min(mid_att, 1.0), q18) / pow(2, q18);
+
 q22 = 0.025 * bass_att;
 q20 = 0.375 + q22;
 q23 = 0.005 * bass_att;
